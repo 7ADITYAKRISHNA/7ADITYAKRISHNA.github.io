@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 960" role="img" aria-labelledby="title desc">
+  <title id="title">Workspace illustration</title>
+  <desc id="desc">A stylized desk with a laptop, notes, and product sketches.</desc>
+  <rect width="900" height="960" fill="#f0eee7"/>
+  <path fill="#0f766e" d="M0 0h900v250H0z"/>
+  <path fill="#d49a2a" d="M705 114c45 0 82 37 82 82s-37 82-82 82-82-37-82-82 37-82 82-82z"/>
+  <path fill="#1f2528" d="M150 330h600c29 0 52 23 52 52v356c0 29-23 52-52 52H150c-29 0-52-23-52-52V382c0-29 23-52 52-52z"/>
+  <path fill="#fff" d="M171 366h558c17 0 30 13 30 30v309c0 17-13 30-30 30H171c-17 0-30-13-30-30V396c0-17 13-30 30-30z"/>
+  <path fill="#d6ece8" d="M188 414h208v135H188z"/>
+  <path fill="#c94f3d" d="M423 414h277v28H423z"/>
+  <path fill="#0f766e" d="M423 470h146v28H423z"/>
+  <path fill="#d49a2a" d="M423 526h236v28H423z"/>
+  <path fill="#e8e0d1" d="M188 588h512v82H188z"/>
+  <path fill="#0f766e" d="M276 797h348l54 71H222z"/>
+  <path fill="#1f2528" d="M145 868h610v36H145z"/>
+  <circle cx="292" cy="480" r="48" fill="#0f766e"/>
+  <path fill="#fff" d="M268 477h48v16h-48z"/>
+</svg>

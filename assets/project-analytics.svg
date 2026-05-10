@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" role="img" aria-labelledby="title desc">
+  <title id="title">ECG compression preview</title>
+  <desc id="desc">A stylized ECG waveform flowing through an autoencoder bottleneck.</desc>
+  <rect width="900" height="660" fill="#d49a2a"/>
+  <rect x="70" y="70" width="760" height="520" rx="8" fill="#fff"/>
+  <rect x="110" y="112" width="190" height="120" rx="8" fill="#f0eee7"/>
+  <rect x="330" y="112" width="190" height="120" rx="8" fill="#1f2528"/>
+  <rect x="550" y="112" width="240" height="120" rx="8" fill="#f0eee7"/>
+  <path fill="none" stroke="#0f766e" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M126 420h70l25-70 42 170 35-100h58l26-76 44 144 34-68h78l35-98 44 152 30-54h126"/>
+  <path fill="none" stroke="#c94f3d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" d="M126 496h94l18-42 31 78 24-36h103l22-38 35 66 24-28h106l20-42 38 78 26-36h106"/>
+  <circle cx="230" cy="172" r="34" fill="#0f766e"/>
+  <path fill="#d49a2a" d="M390 152h70l30 20-30 20h-70l-30-20z"/>
+  <rect x="594" y="151" width="152" height="24" fill="#c94f3d"/>
+</svg>

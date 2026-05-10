@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" role="img" aria-labelledby="title desc">
+  <title id="title">Pose recognition preview</title>
+  <desc id="desc">A stylized real-time pose recognition pipeline with keypoints and sequence blocks.</desc>
+  <rect width="900" height="660" fill="#1f2528"/>
+  <path fill="#2d3637" d="M70 70h760v520H70z"/>
+  <path fill="none" stroke="#d49a2a" stroke-width="20" stroke-linecap="round" d="M246 238h146M508 238h146M450 300v96"/>
+  <rect x="114" y="164" width="152" height="148" rx="8" fill="#f7f5ef"/>
+  <rect x="374" y="164" width="152" height="148" rx="8" fill="#d6ece8"/>
+  <rect x="634" y="164" width="152" height="148" rx="8" fill="#f7f5ef"/>
+  <rect x="322" y="396" width="256" height="126" rx="8" fill="#0f766e"/>
+  <circle cx="190" cy="202" r="20" fill="#c94f3d"/>
+  <path fill="none" stroke="#0f766e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" d="M190 226v42l-42 34m42-34 46 34m-42-54-46-18m46 18 48-18"/>
+  <path fill="#1f2528" d="M405 205h24v24h-24zm44 0h24v24h-24zm-22 44h24v24h-24z"/>
+  <path fill="#0f766e" d="M682 207h56v56h-56z"/>
+  <path fill="#fff" d="M388 442h124v18H388zm0 34h74v18h-74z"/>
+</svg>

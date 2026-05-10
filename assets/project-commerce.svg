@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" role="img" aria-labelledby="title desc">
+  <title id="title">Medical segmentation preview</title>
+  <desc id="desc">A stylized medical image segmentation canvas with mask overlays and metrics.</desc>
+  <rect width="900" height="660" fill="#0f766e"/>
+  <rect x="58" y="58" width="784" height="544" rx="8" fill="#f7f5ef"/>
+  <rect x="96" y="102" width="180" height="456" rx="8" fill="#1f2528"/>
+  <rect x="316" y="102" width="486" height="104" rx="8" fill="#d6ece8"/>
+  <rect x="316" y="242" width="224" height="316" rx="8" fill="#101817"/>
+  <rect x="578" y="242" width="224" height="316" rx="8" fill="#fff"/>
+  <path fill="#d49a2a" d="M382 333c42-36 100-8 112 42 13 55-16 116-68 132-44 13-83-11-91-54-8-45 13-91 47-120z"/>
+  <path fill="#c94f3d" opacity=".82" d="M423 373c26-11 61 5 66 35 6 34-18 71-52 78-26 5-52-10-57-36-5-31 15-65 43-77z"/>
+  <path fill="#0f766e" d="M616 326h148v26H616zm0 54h104v26H616zm0 54h128v26H616zm0 54h92v26h-92z"/>
+  <circle cx="186" cy="168" r="38" fill="#d49a2a"/>
+  <rect x="138" y="246" width="96" height="16" fill="#f7f5ef"/>
+  <rect x="138" y="292" width="108" height="16" fill="#f7f5ef"/>
+  <rect x="138" y="338" width="82" height="16" fill="#f7f5ef"/>
+</svg>
